@@ -1,0 +1,39 @@
+# Editor/OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments and env files
+venv/
+.venv/
+.env
+.env.*
+
+# Airflow local state and logs
+airflow.db
+airflow-webserver.pid
+airflow-scheduler.pid
+logs/
+*/logs/
+
+# Bytecode under project modules
+dags/__pycache__/
+plugins/__pycache__/
+
+# Checkpoints and temporary outputs
+.ipynb_checkpoints/
+tmp/
+temp/
+output/
+data/
+feature_store/
+models/
